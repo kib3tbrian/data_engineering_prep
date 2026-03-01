@@ -4,7 +4,7 @@ A collection of end-to-end data engineering projects built around real-world ins
 
 ## Projects
 
-### 1. 📊 Insurance Claims SQL Analytics
+### 1. Insurance Claims SQL Analytics
 **Stack:** Python, SQLite, Pandas  
 **Concepts:** Window functions, CTEs, fraud detection, aggregations
 
@@ -20,7 +20,7 @@ python run_queries.py
 
 ---
 
-### 2. 🧹 Claims File Processor
+### 2. Claims File Processor
 **Stack:** Python, Pandas, PyArrow  
 **Concepts:** ETL, data cleaning, Parquet output, logging
 
@@ -35,7 +35,7 @@ python claims_processor.py
 
 ---
 
-### 3. ⚡ Kafka-Style ETL Pipeline
+### 3. Kafka-Style ETL Pipeline
 **Stack:** Python, Pandas, SQLite  
 **Concepts:** Kafka producer/consumer pattern, batch processing, idempotency, indexing
 
@@ -52,7 +52,7 @@ python etl_kafka_pipeline.py
 
 ---
 
-### 4. 🚀 FastAPI Claims Data Service
+### 4. FastAPI Claims Data Service
 **Stack:** Python, FastAPI, SQLite  
 **Concepts:** REST API design, data serving layer, query parameters, HTTP error handling
 
@@ -80,7 +80,7 @@ uvicorn api:app --reload
 
 ---
 
-### 5. 🏗️ System Design: Health Claims Pipeline
+### 5. System Design: Health Claims Pipeline
 **Concepts:** Kafka, Spark, Medallion architecture, BigQuery, idempotency, scalability
 
 End-to-end system design for a production-grade claims data pipeline processing 50,000+ events/day.
