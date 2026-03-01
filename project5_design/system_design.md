@@ -1,5 +1,5 @@
 # System Design: Health Insurance Claims Data Pipeline
-### Brian Kibet | Data Engineering Interview
+### Kibet Brian | Data Engineering Interview
 
 ---
 
